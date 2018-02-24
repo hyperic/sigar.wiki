@@ -11,4 +11,4 @@ Welcome to the sigar wiki!
 * [Forums](forums)
 * [History](history)
 
-** Note: this documentation was copied and pasted from the old Hyperic pdf docs and are `mostly` accurate. 
+**Note**: this documentation was copied and pasted from the old Hyperic pdf docs and are `mostly` accurate. 
