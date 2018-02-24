@@ -1,11 +1,11 @@
 Welcome to the sigar wiki!
 
-[Overview]
-[License]
-[Binaries]
-[Versions]
-[Downloads]
-[Documentation]
-[Bugs]
-[Forums]
-[History]
+[Overview](overview)
+[License](license)
+[Binaries](binaries)
+[Versions](versions)
+[Downloads](downloads)
+[Documentation](documentation)
+[Bugs](bugs)
+[Forums](forums)
+[History](history)
