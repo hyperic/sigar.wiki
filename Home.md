@@ -5,6 +5,7 @@ Welcome to the sigar wiki!
 * [Binaries](binaries)
 * [Versions](versions)
 * [Downloads](downloads)
+* [Building from Source](source)
 * [Documentation](documentation)
 * [Bugs](bugs)
 * [Forums](forums)
