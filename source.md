@@ -38,3 +38,13 @@ Test using:
 
     % java -jar sigar-bin/lib/sigar.jar test
 
+## Building on Windows
+
+Rereqs:
+
+ * [cmake](https://cmake.org/download/)
+ * Windows SDK and probably Visual Studio
+ * Visual Studio C++ Build Tools
+
+cmake -G "Visual Studio 15 2017 Win64"
+msbuild sigar.sln
